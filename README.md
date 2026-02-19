@@ -114,6 +114,10 @@ Flow:
 
 ### 4. Deploy to Vercel
 
+📖 **Detailed deployment guide:** See [DEPLOYMENT.md](./DEPLOYMENT.md) for step-by-step instructions.
+
+**Quick steps:**
+
 1. **Push the repo to GitHub** (or GitLab/Bitbucket).
 2. In **Vercel**, click **New Project** and import this repo.
 3. In the project settings on Vercel, set these **Environment Variables**:
@@ -122,9 +126,8 @@ Flow:
    - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
 
 4. Trigger a **Deploy**.
-5. Make sure the **Google OAuth redirect URL** in Supabase includes your Vercel URL, e.g.:
-
-   - `https://your-vercel-app.vercel.app/`
+5. Update **Supabase → Authentication → URL Configuration → Site URL** to your Vercel URL.
+6. Make sure the **Google OAuth redirect URL** in Supabase includes your Vercel URL.
 
 Once deployed, your live app URL from Vercel should:
 
